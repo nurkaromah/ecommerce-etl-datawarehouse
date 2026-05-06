@@ -1,0 +1,92 @@
+order_key,order_ID,user_key,product_key,price,quantity,total_amount,payment_method,payment_status,order_status,created_at
+1,30,5,1,7.0,3,21.0,credit card,paid,return,2020-11-23 16:04:12
+2,49,20,1,7.0,3,21.0,qris,paid,return,2024-04-27 11:45:22
+3,73,24,1,7.0,3,21.0,credit card,paid,pending,2019-10-30 17:20:04
+4,77,11,1,1.0,2,2.0,cod,paid,processing,2023-06-19 03:55:33
+5,106,20,1,1.0,3,3.0,transfer bank,paid,shipped,2019-03-07 22:49:22
+6,123,14,1,7.0,3,21.0,credit card,paid,processing,2024-02-17 02:10:40
+7,139,14,1,7.0,2,14.0,transfer bank,paid,delivered,2019-03-08 02:21:22
+8,152,1,1,7.0,2,14.0,transfer bank,paid,processing,2019-10-02 21:04:48
+9,162,2,1,1.0,2,2.0,transfer bank,paid,delivered,2025-08-10 20:31:25
+10,176,15,1,7.0,1,7.0,e-wallet,paid,shipped,2022-05-10 01:50:29
+11,196,25,1,7.0,3,21.0,cod,paid,return,2024-10-13 09:35:24
+12,205,2,1,7.0,3,21.0,credit card,paid,delivered,2020-02-10 01:13:29
+13,212,8,1,7.0,1,7.0,cod,paid,return,2022-06-08 00:10:01
+14,216,12,1,1.0,2,2.0,qris,paid,pending,2021-07-14 10:05:46
+15,234,16,1,1.0,2,2.0,e-wallet,paid,return,2022-04-15 07:08:44
+16,7,7,2,31.0,2,62.0,e-wallet,paid,processing,2024-03-24 01:25:34
+17,58,1,2,31.0,3,93.0,transfer bank,paid,delivered,2024-04-29 13:24:18
+18,84,23,2,31.0,3,93.0,cod,paid,return,2025-11-14 16:07:51
+19,109,17,2,25.0,2,50.0,credit card,paid,pending,2023-08-11 16:44:42
+20,132,27,2,31.0,1,31.0,qris,paid,pending,2019-11-19 01:35:28
+21,134,24,2,25.0,3,75.0,transfer bank,paid,processing,2024-10-23 19:10:38
+22,170,24,2,25.0,2,50.0,cod,paid,delivered,2024-10-23 09:34:40
+23,187,8,2,31.0,1,31.0,transfer bank,paid,shipped,2020-01-12 17:20:11
+24,206,25,2,31.0,1,31.0,credit card,paid,shipped,2024-06-06 01:41:35
+25,35,1,3,23.0,1,23.0,e-wallet,paid,delivered,2025-04-22 00:36:09
+26,81,15,3,23.0,3,69.0,transfer bank,paid,processing,2022-12-11 17:32:11
+27,86,18,3,23.0,2,46.0,cod,paid,delivered,2021-11-15 09:11:17
+28,98,21,3,23.0,2,46.0,credit card,paid,pending,2025-07-04 16:38:03
+29,102,23,3,17.0,1,17.0,transfer bank,paid,shipped,2019-12-12 22:21:19
+30,113,7,3,23.0,3,69.0,e-wallet,paid,processing,2025-04-05 09:26:45
+31,119,2,3,23.0,1,23.0,credit card,paid,shipped,2022-01-21 09:44:05
+32,138,27,3,23.0,1,23.0,qris,paid,pending,2019-02-16 18:23:53
+33,140,16,3,23.0,3,69.0,cod,paid,processing,2022-07-03 05:41:34
+34,147,23,3,17.0,2,34.0,transfer bank,paid,processing,2020-11-16 02:34:30
+35,148,4,3,23.0,3,69.0,e-wallet,paid,return,2020-02-03 02:37:31
+36,156,1,3,23.0,1,23.0,qris,paid,delivered,2020-03-31 16:13:07
+37,167,9,3,23.0,1,23.0,cod,paid,pending,2019-01-17 19:38:26
+38,197,22,3,23.0,1,23.0,transfer bank,paid,pending,2022-11-29 05:52:08
+39,223,1,3,23.0,2,46.0,transfer bank,paid,delivered,2023-06-08 16:00:15
+40,242,21,3,23.0,2,46.0,cod,paid,return,2021-12-28 03:19:46
+41,41,19,4,210.0,3,630.0,transfer bank,paid,processing,2020-09-04 05:09:00
+42,48,5,4,210.0,2,420.0,e-wallet,paid,shipped,2025-09-14 04:22:47
+43,56,15,4,210.0,1,210.0,cod,paid,pending,2025-03-08 11:42:03
+44,59,2,4,210.0,3,630.0,cod,paid,processing,2022-08-15 23:18:57
+45,88,25,4,210.0,3,630.0,cod,paid,delivered,2026-02-12 23:44:55
+46,93,4,4,204.0,2,408.0,transfer bank,paid,pending,2021-08-30 13:07:17
+47,103,24,4,204.0,3,612.0,qris,paid,pending,2021-07-25 20:37:11
+48,125,17,4,210.0,3,630.0,transfer bank,paid,delivered,2019-03-22 04:57:22
+49,193,5,4,210.0,2,420.0,cod,paid,delivered,2022-11-17 02:34:18
+50,198,13,4,210.0,3,630.0,credit card,paid,processing,2024-03-28 22:20:59
+51,201,4,4,204.0,2,408.0,cod,paid,delivered,2020-11-06 04:02:39
+52,224,1,4,204.0,2,408.0,transfer bank,paid,shipped,2025-10-09 06:48:02
+53,240,3,4,210.0,1,210.0,e-wallet,paid,processing,2025-01-26 13:51:57
+54,14,16,5,8.0,2,16.0,credit card,paid,shipped,2023-07-03 19:44:03
+55,19,6,5,8.0,1,8.0,credit card,paid,processing,2022-01-15 22:05:59
+56,65,23,5,8.0,3,24.0,transfer bank,paid,shipped,2021-01-08 07:44:55
+57,68,27,5,2.0,3,6.0,e-wallet,paid,delivered,2023-08-05 10:41:05
+58,94,18,5,8.0,1,8.0,qris,paid,return,2024-12-09 07:54:47
+59,97,23,5,8.0,2,16.0,transfer bank,paid,processing,2023-08-16 01:13:07
+60,115,6,5,2.0,3,6.0,cod,paid,return,2024-06-06 04:03:17
+61,137,21,5,8.0,1,8.0,credit card,paid,shipped,2024-10-24 22:27:52
+62,190,21,5,2.0,3,6.0,qris,paid,return,2018-09-14 23:28:49
+63,194,17,5,8.0,3,24.0,cod,paid,return,2022-03-17 22:58:50
+64,213,18,5,8.0,3,24.0,credit card,paid,delivered,2023-05-07 02:55:37
+65,220,15,5,8.0,1,8.0,e-wallet,paid,delivered,2020-03-21 11:42:37
+66,237,25,5,8.0,1,8.0,credit card,paid,processing,2020-02-09 18:13:03
+67,39,25,6,21.0,2,42.0,qris,paid,shipped,2019-02-18 15:17:42
+68,50,11,6,21.0,1,21.0,e-wallet,paid,shipped,2018-10-30 15:22:20
+69,55,12,6,27.0,1,27.0,credit card,paid,return,2022-10-19 11:27:15
+70,57,23,6,27.0,3,81.0,credit card,paid,processing,2025-01-05 18:39:07
+71,76,20,6,27.0,1,27.0,credit card,paid,return,2018-09-11 17:23:38
+72,114,15,6,27.0,1,27.0,cod,paid,delivered,2022-08-25 09:30:18
+73,175,17,6,27.0,2,54.0,transfer bank,paid,pending,2020-08-19 07:27:44
+74,179,1,6,27.0,2,54.0,transfer bank,paid,processing,2020-05-13 06:28:42
+75,200,24,6,21.0,2,42.0,qris,paid,processing,2021-08-11 13:38:57
+76,215,7,6,27.0,2,54.0,credit card,paid,shipped,2024-07-24 08:27:35
+77,218,13,6,21.0,1,21.0,e-wallet,paid,delivered,2022-10-13 19:27:54
+78,236,23,6,27.0,3,81.0,transfer bank,paid,pending,2024-08-02 07:46:54
+79,9,14,7,144.0,3,432.0,transfer bank,paid,return,2025-08-16 17:27:51
+80,11,12,7,150.0,1,150.0,transfer bank,paid,processing,2024-03-03 21:34:34
+81,37,2,7,144.0,1,144.0,credit card,paid,processing,2023-12-24 03:55:28
+82,45,27,7,150.0,1,150.0,qris,paid,delivered,2025-11-19 03:08:35
+83,46,18,7,150.0,1,150.0,qris,paid,return,2023-02-03 07:41:33
+84,66,5,7,150.0,1,150.0,e-wallet,paid,pending,2019-10-12 21:50:55
+85,107,7,7,150.0,1,150.0,cod,paid,pending,2021-07-29 00:01:32
+86,116,6,7,144.0,2,288.0,cod,paid,delivered,2020-03-14 18:55:09
+87,120,8,7,150.0,3,450.0,qris,paid,return,2018-09-23 07:23:58
+88,143,2,7,150.0,3,450.0,e-wallet,paid,return,2023-06-19 05:35:53
+89,180,7,7,150.0,3,450.0,credit card,paid,delivered,2020-05-08 16:15:41
+90,189,20,7,144.0,1,144.0,credit card,paid,delivered,2020-11-12 16:24:05
+91,221,11,7,150.0,3,450.0,qris,paid,return,2024-10-15 08:07:22
